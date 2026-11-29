@@ -22,6 +22,7 @@ export const PROFILE = {
     github: 'https://github.com/RaqeebSyedCR7',
     companySite: 'https://raizhorizon.com',
     portfolio: 'https://raqeebsyedcr7.github.io/#connect',
+    sourceRepo: 'https://github.com/RaqeebSyedCR7/RaqeebSyedCR7.github.io',
   },
 };
 
