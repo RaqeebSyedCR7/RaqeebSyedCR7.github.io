@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { Award, GraduationCap, Quote, Sparkles } from 'lucide-react';
+import { Award, GraduationCap, Languages, Quote, ShieldCheck, Sparkles } from 'lucide-react';
 import GlassCard from './GlassCard';
-import { CERTIFICATIONS, EDUCATION, RECOMMENDATION, SKILL_GROUPS } from '../data/portfolioData';
+import { ADDITIONAL_INFO, CERTIFICATIONS, EDUCATION, RECOMMENDATION, SKILL_GROUPS } from '../data/portfolioData';
 
 /**
- * Filterable skill constellation + Education, Certifications, and Recommendation vault.
+ * Filterable skill constellation + Education, Certifications, Mobility, and Recommendation vault.
  */
 export default function SkillsCredentialsVault() {
   const [selectedGroup, setSelectedGroup] = useState('all');
@@ -18,22 +18,22 @@ export default function SkillsCredentialsVault() {
     <section id="vault" className="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:px-6">
       <div className="mb-8 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
         <div>
-          <span className="glass-chip text-accent inline-flex items-center gap-2 rounded-full px-3.5 py-1 font-mono text-[11px] font-medium uppercase tracking-[0.2em]">
-            51+ LinkedIn Skills &amp; Credentials
+          <span className="neu-chip text-accent inline-flex items-center gap-2 rounded-full px-3.5 py-1 font-mono text-[11px] font-medium uppercase tracking-[0.2em]">
+            Core Competencies &amp; Verified Credentials
           </span>
           <h2 className="text-ink mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-5xl">
             Capability <span className="text-prism">Constellation &amp; Vault</span>
           </h2>
         </div>
 
-        <div className="glass-panel flex flex-wrap gap-1.5 rounded-full p-1.5">
+        <div className="neu-inset-sm flex flex-wrap gap-1.5 rounded-full p-1.5">
           <button
             type="button"
             onClick={() => setSelectedGroup('all')}
             className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
               selectedGroup === 'all'
                 ? 'btn-accent'
-                : 'text-ink-secondary hover:bg-glass-subtle hover:text-ink'
+                : 'text-ink-secondary hover:text-ink'
             }`}
           >
             All Disciplines
@@ -46,7 +46,7 @@ export default function SkillsCredentialsVault() {
               className={`rounded-full px-4 py-1.5 text-xs font-semibold transition ${
                 selectedGroup === g.id
                   ? 'btn-accent'
-                  : 'text-ink-secondary hover:bg-glass-subtle hover:text-ink'
+                  : 'text-ink-secondary hover:text-ink'
               }`}
             >
               {g.label.split(',')[0]}
@@ -67,7 +67,7 @@ export default function SkillsCredentialsVault() {
               {group.skills.map((skill) => (
                 <span
                   key={skill}
-                  className="glass-chip text-ink-secondary hover:text-ink rounded-full px-3 py-1.5 text-xs font-medium transition hover:scale-[1.03]"
+                  className="neu-chip text-ink-secondary hover:text-ink rounded-full px-3 py-1.5 text-xs font-medium"
                 >
                   {skill}
                 </span>
@@ -82,11 +82,11 @@ export default function SkillsCredentialsVault() {
         <GlassCard className="p-6 lg:col-span-4">
           <div className="text-accent flex items-center gap-2.5">
             <GraduationCap className="h-5 w-5" />
-            <h3 className="text-ink font-display text-lg font-bold">Education</h3>
+            <h3 className="text-ink font-display text-lg font-bold">Education &amp; Mobility</h3>
           </div>
           <div className="mt-4 space-y-4">
             {EDUCATION.map((edu) => (
-              <div key={edu.school} className="border-glass-line bg-glass-subtle rounded-2xl border p-4">
+              <div key={edu.school} className="neu-inset-sm rounded-2xl p-4">
                 <div className="text-ink font-display text-base font-bold">{edu.school}</div>
                 <div className="text-ink-secondary mt-1 text-xs">{edu.degree}</div>
                 <div className="text-ink-muted mt-2 flex flex-wrap gap-2 font-mono text-[10px]">
@@ -99,6 +99,24 @@ export default function SkillsCredentialsVault() {
                 )}
               </div>
             ))}
+
+            <div className="neu-inset-sm rounded-2xl p-4">
+              <div className="flex items-center gap-2">
+                <ShieldCheck className="text-accent h-4 w-4" />
+                <span className="text-ink font-display text-xs font-bold uppercase tracking-wider">
+                  GCC Readiness
+                </span>
+              </div>
+              <p className="text-ink-secondary mt-1.5 text-xs leading-relaxed">
+                {ADDITIONAL_INFO.mobility}
+              </p>
+              <div className="mt-3 flex items-center gap-2">
+                <Languages className="text-accent h-3.5 w-3.5" />
+                <span className="text-ink-muted font-mono text-[11px]">
+                  {ADDITIONAL_INFO.languages}
+                </span>
+              </div>
+            </div>
           </div>
         </GlassCard>
 
@@ -109,7 +127,7 @@ export default function SkillsCredentialsVault() {
           </div>
           <div className="mt-4 space-y-4">
             {CERTIFICATIONS.map((cert) => (
-              <div key={cert.credentialId} className="border-glass-line bg-glass-subtle rounded-2xl border p-4">
+              <div key={cert.credentialId} className="neu-inset-sm rounded-2xl p-4">
                 <div className="text-ink font-display text-base font-bold">{cert.title}</div>
                 <div className="text-accent mt-1 font-mono text-[11px] font-medium">
                   {cert.issuer} · {cert.date}
@@ -126,7 +144,7 @@ export default function SkillsCredentialsVault() {
         <GlassCard strong prismBeam className="flex flex-col justify-between p-6 lg:col-span-4">
           <div>
             <div className="flex items-center justify-between">
-              <span className="glass-chip text-accent inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-widest">
+              <span className="neu-chip text-accent inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-widest">
                 LinkedIn Endorsement
               </span>
               <Quote className="text-accent h-5 w-5" />
@@ -135,7 +153,7 @@ export default function SkillsCredentialsVault() {
               &ldquo;{RECOMMENDATION.quote}&rdquo;
             </p>
           </div>
-          <div className="border-glass-line mt-6 border-t pt-4">
+          <div className="border-neu-line mt-6 border-t pt-4">
             <div className="text-ink font-display text-sm font-bold">{RECOMMENDATION.author}</div>
             <div className="text-ink-muted mt-0.5 text-xs">{RECOMMENDATION.role}</div>
             <div className="text-accent mt-1 font-mono text-[10px] font-medium">

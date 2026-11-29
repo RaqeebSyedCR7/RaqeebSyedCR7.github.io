@@ -11,8 +11,10 @@ import ProjectDetailModal from './components/ProjectDetailModal';
 import ProjectsShowcase from './components/ProjectsShowcase';
 import SkillsCredentialsVault from './components/SkillsCredentialsVault';
 
+import { PRISM_THEMES } from './data/themes';
+
 /**
- * Root Maximalist Glassmorphism Portfolio Application with Quiet-Luxury Architectural Themes.
+ * Root Maximalist Neumorphism Portfolio Application with Tactile Soft-UI Architectural Themes.
  */
 export default function App() {
   const [themeId, setThemeId] = useState('paper');
@@ -23,7 +25,7 @@ export default function App() {
     document.documentElement.setAttribute('data-theme', themeId);
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {
-      meta.setAttribute('content', themeId === 'paper' ? '#F4F6F6' : themeId === 'slate' ? '#0C1015' : '#13110E');
+      meta.setAttribute('content', PRISM_THEMES[themeId]?.themeColor || '#E9EDF0');
     }
   }, [themeId]);
 

@@ -44,7 +44,7 @@ export default function ProjectVisualPreview({ visualType }) {
         <text x="57" y="79" textAnchor="middle" fill="var(--ink-primary)" fontSize="9.5" fontFamily="monospace" fontWeight="600">
           PAPERCLIP 10
         </text>
-        <rect x="145" y="20" width="78" height="28" rx="8" fill="var(--glass-chip-bg)" stroke="var(--ink-muted)" strokeOpacity="0.45" />
+        <rect x="145" y="20" width="78" height="28" rx="8" fill="var(--bg-base)" stroke="var(--ink-muted)" strokeOpacity="0.45" />
         <text x="184" y="38" textAnchor="middle" fill="var(--ink-primary)" fontSize="9" fontFamily="monospace">
           FFMPEG 4K
         </text>
@@ -52,7 +52,7 @@ export default function ProjectVisualPreview({ visualType }) {
         <text x="184" y="79" textAnchor="middle" fill="var(--ink-primary)" fontSize="9" fontFamily="monospace">
           N8N WEBHOOK
         </text>
-        <rect x="145" y="102" width="78" height="28" rx="8" fill="var(--glass-chip-bg)" stroke="var(--ink-muted)" strokeOpacity="0.45" />
+        <rect x="145" y="102" width="78" height="28" rx="8" fill="var(--bg-base)" stroke="var(--ink-muted)" strokeOpacity="0.45" />
         <text x="184" y="120" textAnchor="middle" fill="var(--ink-primary)" fontSize="9" fontFamily="monospace">
           POSTGRES ERP
         </text>
@@ -151,11 +151,11 @@ export default function ProjectVisualPreview({ visualType }) {
       <text x="180" y="32" textAnchor="middle" fill="var(--ink-primary)" fontSize="9.5" fontFamily="monospace">
         ROOT NODE
       </text>
-      <rect x="70" y="95" width="80" height="26" rx="8" fill="var(--glass-chip-bg)" stroke="var(--ink-muted)" strokeOpacity="0.55" />
+      <rect x="70" y="95" width="80" height="26" rx="8" fill="var(--bg-base)" stroke="var(--ink-muted)" strokeOpacity="0.55" />
       <text x="110" y="112" textAnchor="middle" fill="var(--ink-primary)" fontSize="9" fontFamily="monospace">
         BRANCH A
       </text>
-      <rect x="210" y="95" width="80" height="26" rx="8" fill="var(--glass-chip-bg)" stroke="var(--ink-muted)" strokeOpacity="0.55" />
+      <rect x="210" y="95" width="80" height="26" rx="8" fill="var(--bg-base)" stroke="var(--ink-muted)" strokeOpacity="0.55" />
       <text x="250" y="112" textAnchor="middle" fill="var(--ink-primary)" fontSize="9" fontFamily="monospace">
         BRANCH B
       </text>

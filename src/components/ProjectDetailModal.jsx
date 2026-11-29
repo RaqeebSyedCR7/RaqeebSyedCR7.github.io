@@ -23,17 +23,17 @@ export default function ProjectDetailModal({ project, onClose }) {
       role="dialog"
       aria-modal="true"
       aria-label={project.title}
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 backdrop-blur-md"
+      className="fixed inset-0 z-50 flex items-center justify-center p-4"
       style={{ background: 'var(--modal-backdrop)' }}
       onClick={onClose}
     >
       <div
-        className="glass-panel-strong prism-border-beam max-h-[88vh] w-full max-w-3xl overflow-y-auto overflow-x-hidden rounded-3xl p-6 sm:p-8"
+        className="neu-panel-strong prism-border-beam max-h-[88vh] w-full max-w-3xl overflow-y-auto overflow-x-hidden rounded-3xl p-6 sm:p-8"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-4">
           <div>
-            <span className="glass-chip text-accent rounded-full px-3 py-1 font-mono text-[11px] font-medium">
+            <span className="neu-chip text-accent rounded-full px-3 py-1 font-mono text-[11px] font-medium">
               {project.category} · {project.year} · {project.role}
             </span>
             <h3 className="text-ink mt-3 font-display text-2xl font-extrabold sm:text-3xl">
@@ -45,13 +45,13 @@ export default function ProjectDetailModal({ project, onClose }) {
             type="button"
             onClick={onClose}
             aria-label="Close project inspector"
-            className="glass-chip text-ink-secondary hover:text-ink rounded-full p-2 transition"
+            className="neu-chip text-ink-secondary hover:text-ink rounded-full p-2 transition"
           >
             <X className="h-5 w-5" />
           </button>
         </div>
 
-        <div className="border-glass-line bg-glass-subtle mt-5 h-44 overflow-hidden rounded-2xl border p-4">
+        <div className="neu-inset mt-5 h-44 overflow-hidden rounded-2xl p-4">
           <ProjectVisualPreview visualType={project.visualType} />
         </div>
 
@@ -59,7 +59,7 @@ export default function ProjectDetailModal({ project, onClose }) {
 
         <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
           {project.metrics.map((m) => (
-            <div key={m.k} className="glass-panel min-w-0 rounded-2xl p-3.5">
+            <div key={m.k} className="neu-inset-sm min-w-0 rounded-2xl p-3.5">
               <div className="text-accent break-words font-display text-base font-extrabold sm:text-lg">
                 {m.v}
               </div>
@@ -82,10 +82,10 @@ export default function ProjectDetailModal({ project, onClose }) {
           </ul>
         </div>
 
-        <div className="border-glass-line mt-6 flex flex-wrap items-center justify-between gap-4 border-t pt-5">
+        <div className="border-neu-line mt-6 flex flex-wrap items-center justify-between gap-4 border-t pt-5">
           <div className="flex flex-wrap gap-2">
             {project.stack.map((tech) => (
-              <span key={tech} className="glass-chip text-ink-secondary rounded-full px-3 py-1 font-mono text-xs">
+              <span key={tech} className="neu-chip text-ink-secondary rounded-full px-3 py-1 font-mono text-xs">
                 {tech}
               </span>
             ))}

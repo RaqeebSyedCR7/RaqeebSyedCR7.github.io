@@ -238,15 +238,15 @@ export default function CosmicGlassCanvas({ themeId = 'paper' }) {
     <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
       <div
         className="animate-float-slow absolute -left-32 -top-32 h-[540px] w-[540px] rounded-full blur-3xl transition-all duration-700"
-        style={{ background: theme.orbs[0] }}
+        style={{ background: theme.ambientGlows[0] }}
       />
       <div
         className="animate-float-slow absolute -right-24 top-1/4 h-[620px] w-[620px] rounded-full blur-3xl transition-all duration-700"
-        style={{ background: theme.orbs[1], animationDelay: '-5s' }}
+        style={{ background: theme.ambientGlows[1], animationDelay: '-5s' }}
       />
       <div
         className="animate-float-slow absolute bottom-[-160px] left-1/3 h-[560px] w-[560px] rounded-full blur-3xl transition-all duration-700"
-        style={{ background: theme.orbs[2], animationDelay: '-9s' }}
+        style={{ background: theme.ambientGlows[2], animationDelay: '-9s' }}
       />
 
       <div className="cosmic-grid absolute inset-0 opacity-75" />

@@ -26,10 +26,10 @@ export default function CommandPaletteModal({ open, onClose, themeId, onThemeCha
   const actions = useMemo(
     () => [
       { id: 'nav-overview', group: 'Navigate', label: 'Jump to Hero & KPI Telemetry', href: '#overview' },
-      { id: 'nav-services', group: 'Navigate', label: 'Jump to Craft & LinkedIn Services', href: '#services' },
-      { id: 'nav-work', group: 'Navigate', label: 'Jump to Flagship Work & Case Studies', href: '#work' },
+      { id: 'nav-services', group: 'Navigate', label: 'Jump to Procurement, ERP & AI Services', href: '#services' },
+      { id: 'nav-work', group: 'Navigate', label: 'Jump to Flagship Builds & Initiatives', href: '#work' },
       { id: 'nav-journey', group: 'Navigate', label: 'Jump to Career Timeline (RAIZ, CGI, MeriSKILL)', href: '#journey' },
-      { id: 'nav-vault', group: 'Navigate', label: 'Jump to 51-Skill Constellation & Credentials', href: '#vault' },
+      { id: 'nav-vault', group: 'Navigate', label: 'Jump to Competencies, Education & Certs', href: '#vault' },
       { id: 'nav-connect', group: 'Navigate', label: 'Jump to Contact & Brief Composer', href: '#connect' },
       {
         id: 'copy-email',
@@ -64,7 +64,7 @@ export default function CommandPaletteModal({ open, onClose, themeId, onThemeCha
       ...Object.values(PRISM_THEMES).map((t) => ({
         id: `theme-${t.id}`,
         group: 'Theme',
-        label: `Activate ${t.label} Glass Theme${themeId === t.id ? ' (Active)' : ''}`,
+        label: `Activate ${t.label} Neumorphic Theme${themeId === t.id ? ' (Active)' : ''}`,
         themeTarget: t.id,
       })),
     ],
@@ -112,27 +112,27 @@ export default function CommandPaletteModal({ open, onClose, themeId, onThemeCha
       role="dialog"
       aria-modal="true"
       aria-label="Command Palette"
-      className="fixed inset-0 z-50 flex items-start justify-center px-4 pt-24 backdrop-blur-md"
+      className="fixed inset-0 z-50 flex items-start justify-center px-4 pt-24"
       style={{ background: 'var(--modal-backdrop)' }}
       onClick={onClose}
     >
       <div
-        className="glass-panel-strong prism-border-beam w-full max-w-xl overflow-hidden rounded-3xl p-4"
+        className="neu-panel-strong prism-border-beam w-full max-w-xl overflow-hidden rounded-3xl p-4"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="border-glass-line flex items-center gap-3 border-b pb-3">
+        <div className="neu-inset-sm flex items-center gap-3 rounded-2xl px-3.5 py-2.5">
           <Search className="text-accent h-4 w-4" />
           <input
             autoFocus
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="Search sections, copy contact, or switch glass theme..."
+            placeholder="Search sections, copy contact, or switch neumorphic theme..."
             className="text-ink w-full bg-transparent text-sm placeholder:opacity-55 outline-none"
           />
           <button
             type="button"
             onClick={onClose}
-            className="glass-chip text-ink-muted hover:text-ink rounded-full p-1.5"
+            className="neu-chip text-ink-muted hover:text-ink rounded-full p-1.5"
             aria-label="Close command palette"
           >
             <X className="h-4 w-4" />
@@ -151,7 +151,7 @@ export default function CommandPaletteModal({ open, onClose, themeId, onThemeCha
                 className="text-ink hover:bg-accent-soft flex w-full items-center justify-between rounded-2xl px-3.5 py-2.5 text-left text-sm transition"
               >
                 <div className="flex items-center gap-2.5">
-                  <span className="bg-glass-subtle text-accent rounded-lg px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider">
+                  <span className="neu-inset-sm text-accent rounded-lg px-2 py-0.5 font-mono text-[10px] font-medium uppercase tracking-wider">
                     {item.group}
                   </span>
                   <span>{item.label}</span>

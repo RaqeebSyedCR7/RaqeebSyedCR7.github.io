@@ -104,7 +104,7 @@ export default function GlassNavbar({ themeId, onThemeChange, onOpenCmd }) {
       <nav
         ref={navRef}
         aria-label="Primary Navigation"
-        className="glass-panel-strong mx-auto max-w-6xl overflow-visible rounded-2xl px-3 pt-2 sm:rounded-full sm:px-6"
+        className="neu-panel-strong mx-auto max-w-6xl overflow-visible rounded-2xl px-3 pt-2 sm:rounded-full sm:px-6"
       >
         <div className="flex items-center justify-between gap-2 pb-1.5">
           <a
@@ -114,7 +114,7 @@ export default function GlassNavbar({ themeId, onThemeChange, onOpenCmd }) {
             onMouseLeave={handleLinkLeave}
             className="det-link flex shrink-0 items-center gap-2.5 rounded-full py-1 pl-1 pr-2 transition hover:opacity-90"
           >
-            <span className="glass-chip text-ink flex h-8 w-8 shrink-0 items-center justify-center rounded-full font-display text-xs font-bold tracking-wider">
+            <span className="neu-inset-sm text-ink flex h-8 w-8 shrink-0 items-center justify-center rounded-full font-display text-xs font-bold tracking-wider">
               SAR
             </span>
             <span className="hidden flex-col whitespace-nowrap sm:flex">
@@ -145,7 +145,7 @@ export default function GlassNavbar({ themeId, onThemeChange, onOpenCmd }) {
               type="button"
               onClick={cycleTheme}
               title={`Switch Theme (${PRISM_THEMES[themeId]?.label})`}
-              className="glass-chip text-ink flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-medium hover:opacity-85"
+              className="neu-chip text-ink flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1.5 text-xs font-medium"
             >
               <Palette className="text-accent h-3.5 w-3.5" />
               <span className="hidden xl:inline">{PRISM_THEMES[themeId]?.label}</span>
@@ -155,7 +155,7 @@ export default function GlassNavbar({ themeId, onThemeChange, onOpenCmd }) {
               type="button"
               onClick={onOpenCmd}
               aria-label="Open Command Palette"
-              className="glass-chip text-ink flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1.5 font-mono text-[11px] hover:opacity-85"
+              className="neu-chip text-ink flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-3 py-1.5 font-mono text-[11px]"
             >
               <Command className="text-accent h-3.5 w-3.5" />
               <span className="hidden sm:inline">Ctrl K</span>

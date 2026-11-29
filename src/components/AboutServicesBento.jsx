@@ -1,13 +1,13 @@
 import { motion } from 'framer-motion';
-import { Compass, Cpu, Layers, Megaphone } from 'lucide-react';
+import { Cpu, Database, Layers, Megaphone } from 'lucide-react';
 import GlassCard from './GlassCard';
 import { SERVICES } from '../data/portfolioData';
 
 const SERVICE_ICONS = {
+  'ops-procurement': Layers,
+  'erp-systems': Database,
   'vibe-ai': Cpu,
   marketing: Megaphone,
-  interior: Compass,
-  'ops-data': Layers,
 };
 
 /**
@@ -19,16 +19,15 @@ export default function AboutServicesBento() {
     <section id="services" className="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:px-6">
       <div className="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <span className="glass-chip text-accent inline-flex items-center gap-2 rounded-full px-3.5 py-1 font-mono text-[11px] font-medium uppercase tracking-[0.2em]">
+          <span className="neu-chip text-accent inline-flex items-center gap-2 rounded-full px-3.5 py-1 font-mono text-[11px] font-medium uppercase tracking-[0.2em]">
             Multidimensional Craft
           </span>
           <h2 className="text-ink mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-5xl">
-            Where <span className="text-prism">Design, Operations &amp; AI</span> Collide
+            Where <span className="text-prism">Operations, Supply Chain &amp; AI</span> Collide
           </h2>
         </div>
         <p className="text-ink-muted max-w-md text-sm leading-relaxed">
-          Combining enterprise database discipline from CGI/Daimler, spatial aesthetics, and rapid
-          AI-driven product execution across the UAE.
+          Bridging raw steel manufacturing supply chains, Excel macro ERP systems, Daimler Oracle 12c database discipline, and custom 3D AI execution across the UAE.
         </p>
       </div>
 
@@ -45,10 +44,10 @@ export default function AboutServicesBento() {
             >
               <GlassCard prismBeam={index === 0} className="h-full p-6 sm:p-7">
                 <div className="flex items-start justify-between gap-4">
-                  <div className="bg-accent-soft border-glass-line flex h-12 w-12 items-center justify-center rounded-2xl border">
+                  <div className="neu-inset-sm flex h-12 w-12 items-center justify-center rounded-2xl">
                     <Icon className="text-accent h-6 w-6" />
                   </div>
-                  <span className="glass-chip text-accent rounded-full px-3 py-1 font-mono text-[11px] font-medium">
+                  <span className="neu-chip text-accent rounded-full px-3 py-1 font-mono text-[11px] font-medium">
                     {service.badge}
                   </span>
                 </div>
@@ -64,7 +63,7 @@ export default function AboutServicesBento() {
                   {service.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="glass-chip text-ink-secondary rounded-full px-3 py-1 font-mono text-[11px]"
+                      className="neu-chip text-ink-secondary rounded-full px-3 py-1 font-mono text-[11px]"
                     >
                       {tag}
                     </span>

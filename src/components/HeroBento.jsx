@@ -28,20 +28,20 @@ export default function HeroBento() {
           className="lg:col-span-8"
         >
           <GlassCard strong prismBeam className="h-full p-6 sm:p-10">
-            <div className="flex flex-wrap items-center gap-2">
-              <span className="glass-chip text-ink-secondary inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[11px]">
+            <div className="flex flex-wrap items-center gap-2.5">
+              <span className="neu-chip text-ink-secondary inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 font-mono text-[11px]">
                 <MapPin className="text-accent h-3 w-3" />
                 {PROFILE.location}
               </span>
-              <span className="glass-chip text-ink-secondary inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[11px]">
+              <span className="neu-chip text-ink-secondary inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 font-mono text-[11px]">
                 <ShieldCheck className="text-accent h-3.5 w-3.5" />
-                Verified LinkedIn
+                Verified LinkedIn · Active UAE Visa
               </span>
             </div>
 
             <div className="mt-7">
-              <p className="text-accent font-mono text-xs font-medium uppercase tracking-[0.22em]">
-                Senior Operations Executive @ RAIZ HORIZON · Vibe Coder · AI Developer
+              <p className="text-accent font-mono text-xs font-medium uppercase tracking-[0.2em]">
+                {PROFILE.headline}
               </p>
               <h1 className="text-ink mt-3 font-display text-4xl font-extrabold leading-[1.04] tracking-[-0.03em] sm:text-5xl lg:text-[3.85rem]">
                 SYED ABDUL <span className="text-prism">RAQEEB</span>
@@ -63,7 +63,7 @@ export default function HeroBento() {
                 href={PROFILE.contact.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="glass-chip text-ink inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold hover:opacity-85"
+                className="neu-chip text-ink inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold"
               >
                 <Linkedin className="text-accent h-4 w-4" />
                 <span>LinkedIn</span>
@@ -73,7 +73,7 @@ export default function HeroBento() {
                 href={PROFILE.contact.companySite}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="glass-chip text-ink inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold hover:opacity-85"
+                className="neu-chip text-ink inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold"
               >
                 <Globe2 className="text-accent h-4 w-4" />
                 <span>raizhorizon.com</span>
@@ -92,8 +92,8 @@ export default function HeroBento() {
         >
           <GlassCard prismBeam className="p-6">
             <div className="flex items-center gap-4">
-              {/* Custom Architectural Executive Crest */}
-              <div className="border-glass-line bg-glass-subtle relative flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl border p-1.5">
+              {/* Custom Architectural Executive Crest (Recessed Soft Well) */}
+              <div className="neu-inset relative flex h-20 w-20 shrink-0 items-center justify-center overflow-hidden rounded-2xl p-2">
                 <svg viewBox="0 0 96 96" className="h-full w-full" aria-label="Syed Abdul Raqeeb Monogram Crest">
                   <rect
                     x="4"
@@ -131,7 +131,7 @@ export default function HeroBento() {
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-ink font-display text-lg font-bold">{PROFILE.name}</span>
-                  <span className="glass-chip text-ink-muted rounded-full px-2 py-0.5 font-mono text-[10px]">
+                  <span className="neu-chip text-ink-muted rounded-full px-2 py-0.5 font-mono text-[10px]">
                     {PROFILE.pronouns}
                   </span>
                 </div>
@@ -139,11 +139,11 @@ export default function HeroBento() {
                   {PROFILE.degree}
                 </p>
                 <div className="mt-2.5 flex flex-wrap gap-1.5">
-                  <span className="glass-chip text-accent rounded-full px-2.5 py-0.5 font-mono text-[10px] font-medium">
-                    AI &amp; Operations
+                  <span className="neu-chip text-accent rounded-full px-2.5 py-0.5 font-mono text-[10px] font-medium">
+                    Ops &amp; Procurement
                   </span>
-                  <span className="glass-chip text-ink-secondary rounded-full px-2.5 py-0.5 font-mono text-[10px]">
-                    Dubai, UAE
+                  <span className="neu-chip text-ink-secondary rounded-full px-2.5 py-0.5 font-mono text-[10px]">
+                    AI &amp; 3D Web
                   </span>
                 </div>
               </div>
@@ -153,7 +153,7 @@ export default function HeroBento() {
           <GlassCard strong className="flex flex-1 flex-col justify-between p-6">
             <div>
               <div className="flex items-center justify-between">
-                <span className="glass-chip text-accent inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-widest">
+                <span className="neu-chip text-accent inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-widest">
                   <Cpu className="h-3 w-3" />
                   Personal Philosophy
                 </span>
@@ -163,7 +163,7 @@ export default function HeroBento() {
                 &ldquo;{PROFILE.manifesto}&rdquo;
               </blockquote>
             </div>
-            <div className="border-glass-line text-ink-muted mt-6 flex items-center justify-between border-t pt-4 font-mono text-[11px]">
+            <div className="border-neu-line text-ink-muted mt-6 flex items-center justify-between border-t pt-4 font-mono text-[11px]">
               <span>— {PROFILE.name}</span>
               <span className="text-accent font-medium">AI + OPERATIONS</span>
             </div>
@@ -189,9 +189,9 @@ export default function HeroBento() {
         ))}
       </motion.div>
 
-      {/* Dual-Track Kinetic Marquee Ribbons */}
-      <div className="mt-6 space-y-2.5 overflow-hidden">
-        <div className="marquee-group glass-panel rounded-full py-2.5">
+      {/* Dual-Track Kinetic Marquee Ribbons (Recessed Neumorphic Tracks) */}
+      <div className="mt-6 space-y-3 overflow-hidden px-1 py-1">
+        <div className="marquee-group neu-inset-sm rounded-full py-2.5">
           <div className="marquee-track animate-marquee-left flex w-max items-center gap-6 px-4">
             {[...MARQUEE_TOP, ...MARQUEE_TOP].map((word, idx) => (
               <span
@@ -205,7 +205,7 @@ export default function HeroBento() {
           </div>
         </div>
 
-        <div className="marquee-group glass-panel rounded-full py-2.5">
+        <div className="marquee-group neu-inset-sm rounded-full py-2.5">
           <div className="marquee-track animate-marquee-right flex w-max items-center gap-6 px-4">
             {[...MARQUEE_BOTTOM, ...MARQUEE_BOTTOM].map((word, idx) => (
               <span

@@ -15,7 +15,7 @@ export default function ExperienceTimeline() {
     <section id="journey" className="relative z-10 mx-auto max-w-7xl px-4 py-16 sm:px-6">
       <div className="mb-10 flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <span className="glass-chip text-accent inline-flex items-center gap-2 rounded-full px-3.5 py-1 font-mono text-[11px] font-medium uppercase tracking-[0.2em]">
+          <span className="neu-chip text-accent inline-flex items-center gap-2 rounded-full px-3.5 py-1 font-mono text-[11px] font-medium uppercase tracking-[0.2em]">
             Experience Ledger · 2019 — Present
           </span>
           <h2 className="text-ink mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-5xl">
@@ -23,8 +23,8 @@ export default function ExperienceTimeline() {
           </h2>
         </div>
         <p className="text-ink-muted max-w-md text-sm">
-          From client acquisition and Daimler enterprise database automation in Bengaluru to
-          leading operations &amp; AI systems in Dubai.
+          From Whirlpool technical diagnostics and Daimler Oracle 12c automation in Bengaluru to
+          industrial procurement, Excel ERP systems &amp; AI operations in Dubai.
         </p>
       </div>
 
@@ -34,7 +34,7 @@ export default function ExperienceTimeline() {
           aria-hidden="true"
           className="absolute bottom-4 left-2 top-4 w-px sm:left-4"
           style={{
-            background: 'linear-gradient(180deg, var(--accent), var(--glass-border))',
+            background: 'linear-gradient(180deg, var(--accent), var(--neu-divider))',
           }}
         />
 
@@ -45,8 +45,8 @@ export default function ExperienceTimeline() {
               key={exp.id}
               initial={{ opacity: 0, y: 12 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 'some' }}
-              transition={{ duration: 0.38, delay: idx * 0.04, ease: [0.22, 1, 0.36, 1] }}
+              viewport={{ once: true, amount: 0.02 }}
+              transition={{ duration: 0.35, delay: idx * 0.03, ease: [0.22, 1, 0.36, 1] }}
               className="relative"
             >
               <span
@@ -62,10 +62,10 @@ export default function ExperienceTimeline() {
                 >
                   <div>
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="glass-chip text-accent rounded-full px-3 py-0.5 font-mono text-[11px] font-medium">
+                      <span className="neu-chip text-accent rounded-full px-3 py-0.5 font-mono text-[11px] font-medium">
                         {exp.badge}
                       </span>
-                      <span className="glass-chip text-ink-secondary rounded-full px-3 py-0.5 font-mono text-[11px]">
+                      <span className="neu-chip text-ink-secondary rounded-full px-3 py-0.5 font-mono text-[11px]">
                         {exp.impact}
                       </span>
                     </div>
@@ -85,7 +85,7 @@ export default function ExperienceTimeline() {
                     </div>
                   </div>
 
-                  <span className="glass-chip text-ink inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full">
+                  <span className="neu-chip text-ink inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full">
                     <ChevronDown
                       className={`h-4 w-4 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
                     />
@@ -93,7 +93,7 @@ export default function ExperienceTimeline() {
                 </button>
 
                 {isOpen && (
-                  <div className="border-glass-line mt-5 border-t pt-5">
+                  <div className="border-neu-line mt-5 border-t pt-5">
                     <ul className="text-ink-secondary space-y-2.5 text-sm leading-relaxed">
                       {exp.bullets.map((b) => (
                         <li key={b} className="flex items-start gap-2.5">
@@ -106,7 +106,7 @@ export default function ExperienceTimeline() {
                       {exp.skills.map((skill) => (
                         <span
                           key={skill}
-                          className="glass-chip text-ink-secondary rounded-full px-3 py-1 font-mono text-[11px]"
+                          className="neu-chip text-ink-secondary rounded-full px-3 py-1 font-mono text-[11px]"
                         >
                           {skill}
                         </span>
