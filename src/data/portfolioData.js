@@ -1,6 +1,6 @@
 /**
  * Verified portfolio data synchronized with Syed Abdul Raqeeb's uploaded Resume
- * and live LinkedIn profile (https://www.linkedin.com/in/s-abdul-raqeeb-483a691a0).
+ * and live LinkedIn profile (https://www.linkedin.com/in/syed-abdul-raqeeb).
  */
 
 export const PROFILE = {
@@ -18,7 +18,7 @@ export const PROFILE = {
     email: 'raqeebsyed6829@gmail.com',
     uaePhone: '+971 56 700 0529',
     uaeWhatsapp: 'https://wa.me/971567000529',
-    linkedin: 'https://www.linkedin.com/in/s-abdul-raqeeb-483a691a0',
+    linkedin: 'https://www.linkedin.com/in/syed-abdul-raqeeb',
     github: 'https://github.com/RaqeebSyedCR7',
     companySite: 'https://raizhorizon.com',
     portfolio: 'https://raqeebsyedcr7.github.io/#connect',
