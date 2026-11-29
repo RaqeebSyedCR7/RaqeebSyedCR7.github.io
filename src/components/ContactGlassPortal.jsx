@@ -214,7 +214,18 @@ export default function ContactGlassPortal() {
 
       <footer className="text-ink-muted mt-10 flex flex-col items-center justify-between gap-3 px-2 font-mono text-xs sm:flex-row">
         <span>© {new Date().getFullYear()} {PROFILE.name} · Built with Three.js + React + Neumorphism</span>
-        <span>Press Ctrl+K anywhere to launch Command Palette</span>
+        <div className="flex flex-wrap items-center justify-center gap-4">
+          <a
+            href={PROFILE.contact.sourceRepo}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-accent inline-flex items-center gap-1 font-medium hover:underline"
+          >
+            <span>Open Source (MIT) · Use This Template</span>
+            <ArrowUpRight className="h-3.5 w-3.5" />
+          </a>
+          <span>Press Ctrl+K for Command Palette</span>
+        </div>
       </footer>
     </section>
   );
