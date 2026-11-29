@@ -56,6 +56,12 @@ export default function CommandPaletteModal({ open, onClose, themeId, onThemeCha
         external: PROFILE.contact.github,
       },
       {
+        id: 'ext-template',
+        group: 'External',
+        label: 'Copy This Portfolio Template (MIT Source on GitHub)',
+        external: PROFILE.contact.sourceRepo,
+      },
+      {
         id: 'ext-raiz',
         group: 'External',
         label: 'Visit RAIZ HORIZON Live Platform',
